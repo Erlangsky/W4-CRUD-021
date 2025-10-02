@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\NET MVC - Admin LTE\\NET MVC - Admin LTE.csproj": {}
+    "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\dotnet-mvc-expense-tracker\\NET MVC - Admin LTE.csproj": {}
   },
   "projects": {
-    "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\NET MVC - Admin LTE\\NET MVC - Admin LTE.csproj": {
+    "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\dotnet-mvc-expense-tracker\\NET MVC - Admin LTE.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\NET MVC - Admin LTE\\NET MVC - Admin LTE.csproj",
+        "projectUniqueName": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\dotnet-mvc-expense-tracker\\NET MVC - Admin LTE.csproj",
         "projectName": "NET MVC - Admin LTE",
-        "projectPath": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\NET MVC - Admin LTE\\NET MVC - Admin LTE.csproj",
+        "projectPath": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\dotnet-mvc-expense-tracker\\NET MVC - Admin LTE.csproj",
         "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\NET MVC - Admin LTE\\obj\\",
+        "outputPath": "C:\\Users\\student\\OneDrive - Politeknik Astra\\Desktop\\C#\\dotnet-mvc-expense-tracker\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

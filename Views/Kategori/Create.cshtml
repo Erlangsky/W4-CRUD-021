@@ -1,0 +1,35 @@
+@model dotnet_mvc_expense_tracker.Models.Kategori
+
+@{
+    Layout = "_Layout";
+}
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Tipe</label>
+        <select asp-for="Tipe" class="form-control">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Nama</label>
+        <input asp-for="Nama" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Deskripsi</label>
+        <textarea asp-for="Deskripsi" class="form-control"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Status</label>
+        <select asp-for="Status" class="form-control">
+            <option value="active">Active</option>
+            <option value="not active">Not Active</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Simpan</button>
+</form>

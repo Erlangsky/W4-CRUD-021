@@ -32,7 +32,7 @@ namespace NET_MVC___Admin_LTE.Controllers
             if (email == "admin@gmail.com" && password == "123")
             {
                 // redirect ke dashboard kalau benar
-                return RedirectToAction("Index", "Dashboard");
+                return RedirectToAction("Index", "Kategori");
             }
 
             // kalau salah → kirim error ke View

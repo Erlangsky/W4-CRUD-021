@@ -2,6 +2,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddControllersWithViews();
+builder.Services.AddSingleton<dotnet_mvc_expense_tracker.Data.InMemoryData>(); // <-- ini wajib
 
 var app = builder.Build();
 

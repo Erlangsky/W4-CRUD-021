@@ -1,0 +1,46 @@
+@{
+    Layout = "_Layout";
+}
+
+
+<section class="content">
+    <div class="container-fluid">
+        <a class="btn btn-primary mb-3" href="@Url.Action("Create")">Tambah Kategori</a>
+        <table id="kategoriTable" class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Tipe</th>
+                    <th>Nama</th>
+                    <th>Deskripsi</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach(var item in Model)
+                {
+                    <tr>
+                        <td>@item.Id</td>
+                        <td>@item.Tipe</td>
+                        <td>@item.Nama</td>
+                        <td>@item.Deskripsi</td>
+                        <td>@item.Status</td>
+                        <td>
+                            <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm">Lihat</a>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Hapus</a>                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        $(function () {
+            $('#kategoriTable').DataTable();
+        });
+    </script>
+}
